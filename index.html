@@ -146,6 +146,8 @@
   .ph .say { font-family: var(--display); font-weight: 600; font-size: 19px; margin-top: 2px; }
   .ph .py { font-size: 13px; color: var(--haze); margin-top: 1px; }
   .ph .zh { font-family: var(--han); font-weight: 600; font-size: 20px; text-align: right; }
+  .arr { margin: 12px 0 0 20px; padding: 0; color: var(--haze); font-size: 15px; line-height: 1.5; }
+  .arr li { margin-bottom: 6px; }
   .chk { margin-top: 12px; }
   .chk label { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
   .chk input { width: 22px; height: 22px; margin-top: 1px; accent-color: var(--jade); flex: none; }
@@ -273,6 +275,18 @@
 <main id="v-guide" class="view">
   <div class="wrap" style="padding-top: calc(env(safe-area-inset-top, 0px) + 28px)">
     <h2>Guide</h2>
+
+    <div class="gsub" style="margin-top:18px">
+      <h2 style="font-size:21px">China arrival card</h2>
+      <p class="sub">Fill this out online before you land. It gives you a QR code to show at immigration.</p>
+      <ol class="arr">
+        <li>Open the link below and choose English.</li>
+        <li>Enter your passport details, flight, and where you are staying. First night: Citadines Lujiazui Shanghai, No. 500 Gushan Road, Pudong.</li>
+        <li>Submit it. The site allows this within 3 days before arrival, so do it now or on the way to the airport.</li>
+        <li>Save a screenshot of the QR code to your photos so you can open it with no signal. Do it for every person in your group.</li>
+      </ol>
+      <a class="btn full" style="display:block;text-align:center;text-decoration:none" href="https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply" target="_blank" rel="noopener">Open the arrival card form</a>
+    </div>
 
     <div class="gsub">
       <h2 style="font-size:21px">Before we go</h2>
@@ -431,7 +445,9 @@ const CHECKLIST = [
   ['Set up Alipay or WeChat Pay', 'Link a foreign card before the trip. Many places prefer mobile pay over cash.'],
   ['Download offline maps and a translator', 'Save the languages and areas you need for offline use.'],
   ['Screenshot flights, hotels, and host contacts', 'Keep copies that work with no signal.'],
-  ['Comfortable shoes', 'Expect a lot of walking at the factories and while touring.']
+  ['Comfortable shoes', 'Expect a lot of walking at the factories and while touring.'],
+  ['Toilet paper and paper towels', 'Public restrooms often have no paper. Carry a small supply, especially for the ladies.'],
+  ['Save your arrival card QR code', 'Screenshot it so it opens with no signal. See the arrival card section above.']
 ];
 /* ============ END EDIT ============ */
 
