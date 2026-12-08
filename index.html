@@ -373,6 +373,8 @@ const ITINERARY = [
     note: 'Land at Guangzhou Baiyun International Airport (CAN). Flight details to come.' },
   { date: '2026-12-08', time: 'Day', title: 'Visit Foshan Zhongda Leader Drive Technology',
     note: 'No. 8 Chuangsheng Road, Beijiao Town, Shunde District, Foshan, Guangdong. Hotel to be confirmed.' },
+  { date: '2026-12-08', time: 'Lunch', title: 'Lunch at Laozhu (Heyue Branch)',
+    note: 'Shunde-style private kitchen in Foshan. Try the chicken and fish maw soup with chicken wings and the tofu pudding.' },
   { date: '2026-12-09', time: 'Day', title: 'Tour Guangzhou with ZD',
     note: 'Larry suggested Guangzhou as a great place to visit. Hotel to be confirmed.' },
   { date: '2026-12-10', time: 'Morning', title: 'Train G6565 to Hong Kong',
@@ -419,7 +421,8 @@ const PLACES = [
     py: 'Níngbō Zhōngdà Lìdé Zhìnéng Chuándòng Gǔfèn Yǒuxiàn Gōngsī', lat: 30.234494, lon: 121.208804 },
   { type: 'factory', en: 'Foshan Zhongda Leader Drive Technology', zh: '佛山中大力德驱动科技有限公司', addrZh: '广东省佛山市顺德区北滘镇创盛路8号',
     addr: 'No. 8 Chuangsheng Road, Beijiao Town, Shunde District, Foshan, Guangdong',
-    when: 'Dec 8 visit', py: 'Fóshān Zhōngdà Lìdé Qūdòng Kējì Yǒuxiàn Gōngsī', lat: 22.933143, lon: 113.201977 }
+    when: 'Dec 8 visit', py: 'Fóshān Zhōngdà Lìdé Qūdòng Kējì Yǒuxiàn Gōngsī', lat: 22.933143, lon: 113.201977 },
+  { type: 'food', en: 'Laozhu (Heyue Branch)', zh: '老珠(荷岳分店)', py: 'Lǎozhū (Héyuè Fēndiàn)', addr: 'Yuebucun, Lecong Town, Shunde, Foshan, Guangdong', when: 'Dec 8 lunch. Try the chicken and fish maw soup', lat: 22.956601, lon: 113.136679 }
 ];
 
 const PHRASES = [
@@ -727,6 +730,7 @@ const TYPES = {
   factory: { label: 'Factories', color: '#5FB89A' },
   airport: { label: 'Airports',  color: '#6FA8DC' },
   transit: { label: 'Trains',    color: '#E8B04A' },
+  food:    { label: 'Food',      color: '#B58AE0' },
   tbd:     { label: 'Area only', color: '#8FA3B8' }
 };
 let map = null, mapReady = false, mapFilter = 'all';
