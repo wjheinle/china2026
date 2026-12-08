@@ -776,9 +776,12 @@ function setupTiles() {
 }
 
 function mapsLink(p) {
+  // Apple Maps and Android maps use the shifted China coordinates for mainland places, so hand them those.
+  const c = shiftedPlace(p) ? wgs2gcj(p.lat, p.lon) : [p.lat, p.lon];
+  const lat = c[0].toFixed(6), lon = c[1].toFixed(6);
   const ios = /iPad|iPhone|iPod/.test(navigator.userAgent);
-  return ios ? 'https://maps.apple.com/?ll=' + p.lat + ',' + p.lon + '&q=' + encodeURIComponent(p.en)
-             : 'geo:' + p.lat + ',' + p.lon + '?q=' + p.lat + ',' + p.lon + '(' + encodeURIComponent(p.en) + ')';
+  return ios ? 'https://maps.apple.com/?ll=' + lat + ',' + lon + '&q=' + encodeURIComponent(p.en)
+             : 'geo:' + lat + ',' + lon + '?q=' + lat + ',' + lon + '(' + encodeURIComponent(p.en) + ')';
 }
 function popupFor(p, i) {
   const d = document.createElement('div');
